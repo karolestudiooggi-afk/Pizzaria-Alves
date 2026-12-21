@@ -7,7 +7,7 @@ Landing page da Pizzaria Alves, delivery de pizza em Aracaju. Site estático: HT
 - `index.html`: estrutura e textos da página
 - `styles.css`: visual
 - `js/dados.js`: WhatsApp, horários, sabores, preços e adicionais
-- `js/app.js`: carrossel, animações de rolagem, carrinho e pedido no WhatsApp
+- `js/app.js`: carrossel automático (tempo em `TEMPO`), cenas de rolagem, carrinho e pedido no WhatsApp
 - `img/`: logo, pizzas, ingredientes e texturas
 
 ## Mudar preço, sabor ou horário
