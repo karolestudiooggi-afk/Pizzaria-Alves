@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pizzaria Alves</title>
+<meta name="description" content="Pizza grande de 8 fatias a partir de R$ 40, com até 2 sabores. Só delivery, em Aracaju. Peça pelo WhatsApp.">
+<meta name="theme-color" content="#a81e22">
+<meta property="og:title" content="Pizzaria Alves Delivery">
+<meta property="og:description" content="Pizza grande de 8 fatias a partir de R$ 40, em Aracaju.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="icon" href="img/calabresa.webp">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&family=Figtree:wght@400;500;600;700;800&family=Inter+Tight:wght@800;900&family=Permanent+Marker&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head><body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="cart" viewBox="0 0 24 24"><path d="M2 3h3l3 12h10l3-9H6M9 20h.01M17 20h.01"/></symbol>
+<pattern id="tl" width="22" height="16" patternUnits="userSpaceOnUse"><rect width="22" height="16" fill="#7a1a15"/><rect x="1" y="1" width="20" height="14" rx="2" fill="#c9372a"/><rect x="2" y="2" width="18" height="4" rx="2" fill="#e8694f" opacity=".7"/></pattern>
+<pattern id="br" width="60" height="36" patternUnits="userSpaceOnUse"><rect width="60" height="36" fill="#d8b494"/><g fill="#a64a30"><rect x="1" y="1" width="56" height="15" rx="2"/><rect x="-29" y="19" width="56" height="15" rx="2" fill="#93402a"/><rect x="31" y="19" width="56" height="15" rx="2" fill="#b35539"/></g></pattern>
+<radialGradient id="dm" cx=".35" cy=".25" r=".85"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#200" stop-opacity=".6"/></radialGradient>
+<radialGradient id="hot" cx=".3" cy=".85" r=".9"><stop offset="0" stop-color="#ffb13d"/><stop offset=".35" stop-color="#c24a12"/><stop offset="1" stop-color="#2b0d06"/></radialGradient>
+<linearGradient id="fl" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#ffe27a"/><stop offset=".5" stop-color="#ff9a1f"/><stop offset="1" stop-color="#e8420f"/></linearGradient>
+<symbol id="oven" viewBox="0 0 600 520"><path d="M250 6h100v60H250z" fill="#38302f"/><path d="M242 2h116v14H242z" fill="#54494a"/>
+<path id="dome" d="M20 400C20 170 150 46 300 46s280 124 280 354z" fill="url(#tl)"/><path d="M20 400C20 170 150 46 300 46s280 124 280 354z" fill="url(#dm)"/>
+<path d="M75 400a225 225 0 0 1 450 0z" fill="#e5c79e"/><g stroke="#a98659" stroke-width="3"><path d="M75 400h65M85 332l62 20M116 270l54 38M165 219l39 52M228 187l22 61M300 175v65M372 187l-22 61M435 219l-39 52M484 270l-54 38M515 332l-62 20"/></g>
+<path d="M140 400a160 160 0 0 1 320 0z" fill="url(#hot)"/>
+<g class="fl" fill="url(#fl)"><path d="M160 396c-14-50 20-60 14-112 34 26 26 50 40 66 4-26 0-40 12-62 24 38 34 70 14 108z"/><path d="M186 396c-8-30 14-40 14-66 20 20 26 42 16 66z" fill="#fff0a8"/></g>
+<path d="M150 384h96v14h-96z" fill="#5a2d17"/><path d="M6 398h588v40H6z" fill="#e5c79e"/><path d="M6 426h588v12H6z" fill="#b8935f"/><path d="M26 438h548v80H26z" fill="url(#br)"/></symbol>
+</defs></svg>
+
+<header class="hero" id="inicio">
+ <div class="top"><nav aria-label="Principal"><a href="#sabores">Sabores</a><a href="#preparo">O preparo</a><a href="#turbine">Turbine</a></nav><a href="#inicio"><img src="img/logo.webp" alt="Pizzaria Alves Delivery" width="771" height="381"></a><nav><a href="#contato">Horários</a><a href="https://www.instagram.com/pizzariaalves_/">Instagram</a><button class="cb" data-cart aria-label="Abrir pedido"><svg class="sheet"><use href="#cart"/></svg><b data-n>0</b></button></nav></div>
+ <div class="ht"><p class="k" id="kick">Pizza grande, 8 fatias, na sua casa</p><h1 id="hn" aria-live="polite">Calabresa</h1></div>
+ <img class="side s1" id="s1" src="img/i_calabresa.webp" alt=""><img class="side s2" id="s2" src="img/i_tomate.webp" alt="">
+ <div class="st"><svg class="ring" viewBox="0 0 1000 1000" id="ring"></svg><img id="hp" src="img/calabresa.webp" alt="Pizza de calabresa vista de cima" width="860" height="860"></div>
+ <button class="ar al" id="prev" aria-label="Sabor anterior"><img alt=""><span>‹</span></button><button class="ar an" id="next" aria-label="Próximo sabor"><img alt=""><span>›</span></button>
+ <button class="ord" id="ho"><b>R$ 40</b><span>Pedir calabresa</span><i><svg class="sheet"><use href="#cart"/></svg></i></button>
+</header>
+
+<div class="pa" id="pa"><img class="pz" src="img/calabresa.webp" alt="" id="pz"><a class="l" href="#inicio"><img class="lg" src="img/logo.webp" alt="Pizzaria Alves, voltar ao início"></a><a href="#sabores">Sabores</a><a href="#preparo">O preparo</a><a href="#turbine">Turbine</a><a href="#contato">Horários</a><button class="cb" data-cart aria-label="Abrir pedido"><svg class="sheet"><use href="#cart"/></svg><b data-n>0</b></button><button class="go" data-cart>Pedir</button></div>
+
+<main>
+<section class="sab" id="sabores"><p class="k">Pizza grande, 8 fatias, até 2 sabores</p><h2>Escolha a sua.</h2><div class="pl" id="pl"></div>
+<div class="ls"><div class="lh"><h3>O cardápio inteiro</h3><input id="q" type="search" placeholder="Buscar sabor ou ingrediente" aria-label="Buscar sabor ou ingrediente"></div><div class="fi" id="fi"></div><ul class="li" id="li"></ul><div class="mo"><button class="pill" id="mo"><span></span><i>+</i></button></div></div></section>
+
+<section class="met" id="preparo"><div class="mk"><div class="mh"><div><p class="k">O preparo</p><h2>Como nasce uma pizza.</h2><ol class="sp" id="sp"></ol></div><div class="tx" id="tx" aria-live="polite"></div></div>
+<div class="bd" id="bd"><svg viewBox="0 0 1060 466" preserveAspectRatio="none" id="bs"><defs><clipPath id="bc" clipRule="evenodd"><path clip-rule="evenodd" d="M330 0H830C985 0 1060 100 1060 233S985 466 830 466H330C240 466 190 380 165 305 155 282 140 279 118 279H45C18 279 0 260 0 233S18 187 45 187H118C140 187 155 184 165 161 190 86 240 0 330 0ZM44 216a17 17 0 1 0 1 0Z"/></clipPath></defs><image href="img/wood.webp" width="1060" height="470" preserveAspectRatio="xMidYMid slice" clip-path="url(#bc)"/><path d="M330 2H830C985 2 1058 100 1058 233S985 464 830 464H330C240 464 190 380 165 305 155 282 140 279 118 279H45C18 279 2 260 2 233S18 187 45 187H118C140 187 155 184 165 161 190 86 240 2 330 2Z" fill="none" stroke="#f6d9ae" stroke-width="4"/></svg><div class="lay" id="lay"></div><div class="ov" id="ov"><svg><use href="#oven"/></svg><div class="pe"></div><img src="img/p5.webp" alt="" id="oi"></div></div></div></section>
+
+<section class="box" id="caixa"><div class="bk"><svg viewBox="0 0 1500 800" preserveAspectRatio="xMidYMid slice" aria-hidden="true" fill="none" stroke="#7c2126" stroke-width="86" stroke-linecap="round"><path d="M-40 330C90 380-20 500 40 620S230 610 290 700 280 860 280 860M1460-40C1420 180 1560 250 1420 380S1180 440 1230 560 1420 700 1400 860"/><path d="M215 330h.1"/><path d="M730 95l20 60"/></svg>
+<div class="sc" aria-hidden="true"><div class="tr" id="tr"><div class="cx" style="transform:translateZ(-92px) rotate(5deg)"><div class="f"></div><div class="fr">Pizzaria Alves</div></div><div class="cx" style="transform:translateZ(-46px) rotate(-3deg)"><div class="f"></div><div class="fr">Pizzaria Alves</div></div><div class="cx"><div class="f"></div><div class="pp"></div><div class="fr">Pizzaria Alves</div></div><div class="bp sl" id="bp"></div><div class="lid" id="lid"><div class="f"><img src="img/logo.webp" alt=""><svg class="sea" id="sea" viewBox="0 0 200 200"><circle cx="100" cy="100" r="98" fill="#d62828"/><circle cx="100" cy="100" r="58" fill="none" stroke="#f8eedb" stroke-width="2"/><path id="sc" d="M100 26a74 74 0 1 1-.1 0" fill="none"/><text fill="#f8eedb" font-family="Figtree" font-weight="800" font-size="21.5"><textPath href="#sc" textLength="452">Lacrada quentinha · Lacrada quentinha · </textPath></text><text x="100" y="111" text-anchor="middle" fill="#f8eedb" font-family="Inter Tight" font-weight="900" font-size="32">Alves</text></svg></div><div class="f n"></div></div></div></div>
+<div class="bt"><div><p class="k">Na caixa</p><h2>Fechou, lacrou, saiu.</h2><p>Cortada em oito e direto pra moto.</p></div><div class="or" data-order></div></div></div></section>
+
+<section class="tu" id="turbine"><p class="k">Turbine sua pizza</p><h2>Põe mais, que cabe.</h2><p class="in">Toque nos adicionais e veja a pizza ganhar recheio. O preço de cada um já está somado no botão.</p>
+<div class="tg" id="tg"><div class="co" id="xl"></div><div class="mz"><div id="mz"><img id="mbs" src="img/mussarela.webp" alt="Pizza com os adicionais escolhidos"></div></div><div class="co" id="xr"></div><svg class="ww" id="ww" aria-hidden="true"></svg></div>
+<div class="mb"><select id="sel" aria-label="Sabor da pizza"></select><button class="go" id="add"></button></div></section>
+</main>
+
+<footer class="ft" id="contato"><div class="fw"><div class="fo"></div></div><p class="k" id="ab"></p><h2>Quentinha, na sua porta.</h2><p class="in">Só delivery, em Aracaju. Entrega em média de 30 a 50 minutos. Cartão e Pix.</p>
+<div class="mat"><b aria-hidden="true">CHEGOU!</b><div class="bxo"><div><div class="va">Valeu!</div><p>Pedindo pelo <a href="https://alves.cardapio.top">cardápio digital</a> você ganha uma raspadinha e concorre a prêmio na hora.</p><p>Escolha uma fatia pra ir a qualquer canto do site.</p></div><svg class="wh" id="wh" viewBox="0 0 300 300" role="navigation" aria-label="Atalhos"></svg><div class="re" id="re"></div></div><div class="tray"><i></i></div></div></footer>
+<dialog id="dl" aria-label="Seu pedido"><div class="dg"><button class="x0" id="x0" aria-label="Fechar">×</button><div data-order="full"></div><div class="gu"><span>Guaraná Antarctica 1 L<br>R$ 8,00</span><button id="gu">Adicionar</button></div><label for="obs">Meio a meio, borda, endereço</label><textarea id="obs" placeholder="Ex.: metade calabresa, metade frango. Rua, número e bairro."></textarea><div style="margin-top:18px"><a class="go" id="wa" target="_blank" rel="noopener">Enviar pedido no WhatsApp</a><p class="h">O WhatsApp abre com o pedido escrito, no (79) 99823-2379. A pizzaria confirma o valor final e a taxa de entrega.</p></div></div></dialog>
+<div class="to" id="to" role="status"></div>
+
+<script src="js/dados.js"></script>
+<script src="js/app.js"></script>
+</body></html>
