@@ -48,6 +48,14 @@ hero(0,1);$('prev').onclick=()=>hero(H-1);$('next').onclick=()=>hero(H+1);$('ho'
 $('ring').onclick=e=>{const h=e.target.closest('[data-h]');if(h)hero(+h.dataset.h)};
 {const h=document.querySelector('.hero');let x;h.addEventListener('pointerdown',e=>x=e.clientX);h.addEventListener('pointerup',e=>{const d=e.clientX-x;if(Math.abs(d)>50)hero(H+(d<0?1:-1))});h.addEventListener('dragstart',e=>e.preventDefault());h.addEventListener('keydown',e=>{if(e.key==='ArrowRight')hero(H+1);if(e.key==='ArrowLeft')hero(H-1)})}
 
+/* Troca automática: para com o mouse em cima, com a aba escondida ou fora da tela; recomeça a contar depois de um toque */
+{const TEMPO=4500,h=document.querySelector('.hero');let t,over=false;
+ TOP.forEach(x=>[x.im,'i_'+x.a,'i_'+x.b].forEach(n=>{new Image().src=`img/${n}.webp`}));
+ const stop=()=>clearInterval(t),go=()=>{stop();if(!matchMedia('(prefers-reduced-motion:reduce)').matches)t=setInterval(()=>{if(over||document.hidden||$('dl').open||scrollY>innerHeight*.6)return;$('hn').setAttribute('aria-live','off');hero(H+1)},TEMPO)};
+ h.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')over=true});h.addEventListener('pointerleave',()=>over=false);
+ h.addEventListener('focusin',e=>{if(e.target.matches(':focus-visible'))over=true});h.addEventListener('focusout',()=>over=false);
+ ['pointerdown','pointerup','keydown'].forEach(e=>h.addEventListener(e,()=>{$('hn').setAttribute('aria-live','polite');go()}));go()}
+
 /* Pratos */
 const rim=(k,c)=>{let o='';if(k===0)for(let i=0;i<26;i++)o+=`<path transform="rotate(${i*360/26} 150 150)" d="M139 32v-13h21v17h-12v-8" fill="none" stroke="${c}" stroke-width="4.5"/>`;
  if(k===2)for(let i=0;i<30;i++)o+=`<circle transform="rotate(${i*12} 150 150)" cx="150" cy="27" r="${i%2?3:7}" fill="${c}"/>`;
