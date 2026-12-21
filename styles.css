@@ -140,3 +140,8 @@ dialog{border:0;padding:0;margin:0 0 0 auto;width:min(100%,460px);height:100dvh;
 @media(max-width:820px){.esc .pl{grid-template-columns:1fr 1fr;gap:2.4svh 12px;margin-top:2.4svh}.esc .pt{max-width:min(43vw,24svh)}.esc .pl p{display:none}.esc .pl h3{font-size:clamp(18px,5vw,24px);margin:8px 0}.pt em{min-width:44px;height:44px;font-size:14px}.esc .pill{min-height:44px;padding:3px 4px 3px 14px}.esc .pill i{width:32px;height:32px}.rl{filter:drop-shadow(0 14px 16px #0006)}}
 @media(max-width:820px) and (max-height:720px){.esc{padding-top:80px}.esc .pt{max-width:min(38vw,20svh)}.esc .pl{gap:1.4svh 12px;margin-top:1.6svh}.esc .pl h3{margin:4px 0;font-size:16px}.esc .pill{min-height:40px}}
 .side{width:min(27vw,400px)}.s1{left:-2vw}.s2{right:-1.5vw}.ex img{width:78px}.pt img{filter:drop-shadow(0 6px 8px #3a120a55)}@media(max-width:940px){.ex img{width:54px}}@media(max-width:820px){.side{width:36vw}.s1{left:-11vw}.s2{right:-11vw}}
+
+.top img{height:clamp(78px,11.5svh,112px);filter:drop-shadow(0 5px 8px #0005)}.top{padding-top:10px;padding-bottom:4px}
+.pa .lg{height:52px}.lid img{width:74%}.ou img{width:38%}
+@media(max-width:820px){.top img{height:86px}.pa .lg{height:46px}}
+.lid img{margin-bottom:24%}
