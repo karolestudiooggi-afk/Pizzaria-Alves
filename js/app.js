@@ -107,8 +107,9 @@ function method(p){const v=p<.78?p/.78*7:7+(p-.78)/.22,i=cl(Math.floor(v),0,7);i
  const w=cl((v-6.05)/.8),z=Math.sin(w*Math.PI);$('oi').src=w<.5?'img/p5.webp':'img/calabresa_ac.webp';$('oi').style.transform=`translateY(${(1-z)*46-8}%) scale(${1-.38*z},${.42-.18*z})`;document.querySelector('.pe').style.transform=`translateY(${(1-z)*150-22}%) scale(${1-.38*z})`;
  const S7=LY[11];S7.style.opacity=raw?0:1;
  const c=cl((v-7.06)/.56)*4,ci=Math.min(3,Math.floor(c)),cf=c-ci,cut=v>7.05&&c<4,g=ez(cl((v-7.64)/.14));
- $('kn').style.opacity=cut?cl(Math.min(cf*6,(1-cf)*6)):0;$('kn').setAttribute('transform',`rotate(${ci*45}) translate(0 ${150-230*ez(cf)})`);
- [...$('ct').children].forEach((l,k)=>{l.style.strokeDasharray='510';l.style.strokeDashoffset=k<ci||c>=4?0:k===ci&&cut?510*(1-ez(cf)):510});$('ct').style.opacity=v>7.05&&g<.5?.75:0;
+ const AF=[0,-90,-45,45],q=ez(cl((cf-.12)/.74)),ty=-296+590*q,up=cl(1-cf/.12)+cl((cf-.86)/.14);
+ $('kn').style.opacity=cut?1-up:0;$('kn').setAttribute('transform',`rotate(${AF[ci]}) translate(0 ${ty}) scale(${1+.07*up})`);
+ [...$('ct').children].forEach((l,k)=>{l.style.strokeDasharray='580';l.style.strokeDashoffset=k<ci||c>=4?0:k===ci&&cut?580*(1-q):580});$('ct').style.opacity=v>7.05&&g<.5?.8:0;
  gap(S7,g*2.6,ez(cl((v-7.8)/.14))*13)}
 $('sp').onclick=e=>{const l=e.target.closest('li');if(!l)return;const k=[...$('sp').children].indexOf(l),q=(k+.75)<7?(k+.75)/7*.78:.97,m=$('preparo');scrollTo({top:m.offsetTop+q*(m.offsetHeight-innerHeight)})};
 
