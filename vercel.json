@@ -56,6 +56,15 @@
           "value": "public, max-age=86400"
         }
       ]
+    },
+    {
+      "source": "/capa.jpg",
+      "headers": [
+        {
+          "key": "Cross-Origin-Resource-Policy",
+          "value": "cross-origin"
+        }
+      ]
     }
   ]
 }
