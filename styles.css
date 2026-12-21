@@ -1,3 +1,13 @@
+@font-face{font-family:"Courier Prime";font-weight:400;font-display:swap;src:url(fontes/courier-prime-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Courier Prime";font-weight:700;font-display:swap;src:url(fontes/courier-prime-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-weight:400;font-display:swap;src:url(fontes/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-weight:500;font-display:swap;src:url(fontes/figtree-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-weight:600;font-display:swap;src:url(fontes/figtree-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-weight:700;font-display:swap;src:url(fontes/figtree-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:"Figtree";font-weight:800;font-display:swap;src:url(fontes/figtree-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-weight:800;font-display:swap;src:url(fontes/inter-tight-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:"Inter Tight";font-weight:900;font-display:swap;src:url(fontes/inter-tight-latin-900-normal.woff2) format("woff2")}
+@font-face{font-family:"Permanent Marker";font-weight:400;font-display:swap;src:url(fontes/permanent-marker-latin-400-normal.woff2) format("woff2")}
 :root{color-scheme:light;--cream:#f8eedb;--ink:#2a1512;--red:#d62828;--wine:#7c2126;--green:#1f4430;--gold:#f2a73b}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;background:var(--cream);color:var(--ink);font:500 17px/1.5 Figtree,system-ui,sans-serif;overflow-x:clip}

@@ -4,8 +4,11 @@ const nz=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 const doce=f=>/chocolate|goiabada|doce de leite/i.test(f.d);
 const im=n=>{const t=TOP.find(t=>t.n===n);if(t)return t.im;if(/Chocolate|Prest|Paçoca/.test(n))return'prestigio';if(/Carne|Charque|Sergip/.test(n))return'carnedosol';if(/Calab|Baiana|Nordest|Caipira/.test(n))return'calabresa_ac';if(/Portug|Brasileir|Moda [12]|Exager|Presunto|Campon/.test(n))return'portuguesa';if(/Fran|Crocante/.test(n))return'franbacon';return'mussarela'};
 
+/* Pedido salvo no navegador: nome, preço e adicionais são conferidos com js/dados.js antes de usar */
+const GUARANA=['Guaraná Antarctica 1 L',8];
+const valida=e=>{const q=Math.min(99,Math.floor(Number(e&&e.q)));if(!(q>0))return null;if(e.n===GUARANA[0])return{k:e.n+'|',n:e.n,p:GUARANA[1],x:[],q};const f=F.find(f=>f.n===e.n);if(!f)return null;const x=X.filter(x=>Array.isArray(e.x)&&e.x.includes(x[1]));return{k:f.n+'|'+x.map(x=>x[1]).join(),n:f.n,p:f.p+x.reduce((a,b)=>a+b[2],0),x:x.map(x=>x[1]),q}};
 /* Pedido */
-let nw='',S={i:[],o:''};try{const s=JSON.parse(localStorage.getItem('alves'));if(s&&Array.isArray(s.i))S=s}catch{}
+let nw='',S={i:[],o:''};try{const s=JSON.parse(localStorage.getItem('alves'));if(s&&Array.isArray(s.i))S={o:String(s.o||'').slice(0,600),i:s.i.slice(0,40).map(valida).filter(Boolean)}}catch{}
 const keep=()=>{try{localStorage.setItem('alves',JSON.stringify(S))}catch{}};
 let tt;const toast=m=>{$('to').textContent=m;$('to').classList.add('on');clearTimeout(tt);tt=setTimeout(()=>$('to').classList.remove('on'),2200)};
 const put=(n,p,x=[])=>{const k=n+'|'+x.join();const e=S.i.find(i=>i.k===k);e?e.q++:S.i.push({k,n,p,x,q:1});nw=k;draw();nw='';toast(n+' no pedido')};
@@ -21,11 +24,11 @@ function draw(){
  const D=['Dom','Seg','Ter','Qua','Qui','Sex','Sáb'];
  $('re').innerHTML='<h3>PIZZARIA ALVES</h3><p style="text-align:center;color:inherit;font-weight:400">Delivery em Aracaju</p><hr>'+(S.i.map(i=>`<div><span>${i.q} x ${esc(i.n)}</span><span>${(i.q*i.p).toFixed(2).replace('.',',')}</span></div>`).join('')||'<div><span>Pizza grande</span><span>desde 40,00</span></div>')+(S.i.length?`<div class="t"><span>SUBTOTAL</span><span>${R(t)}</span></div>`:'')+'<hr>'+HORAS.map((h,i)=>`<div><span>${D[i]}</span><span>${h?h[0]+'h às '+h[1]+'h':'fechado'}</span></div>`).join('')+'<hr><div style="justify-content:center"><a href="https://wa.me/'+ZAP+'">(79) 99823-2379</a></div><div style="justify-content:center"><a href="https://www.instagram.com/pizzariaalves_/">@pizzariaalves_</a></div>';
  keep()}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){const i=S.i[b.dataset.k];i.q+=+b.dataset.v;if(i.q<1)S.i.splice(b.dataset.k,1);draw();return}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-k]');if(b){const i=S.i[b.dataset.k];if(!i)return;i.q=Math.min(99,i.q+ +b.dataset.v);if(i.q<1)S.i.splice(b.dataset.k,1);draw();return}
  if(e.target.closest('[data-cart]')){$('dl').showModal();return}
  const p=e.target.closest('[data-p]');if(p){const f=F.find(f=>f.n===p.dataset.p);put(f.n,f.p)}});
 $('x0').onclick=()=>$('dl').close();$('dl').onclick=e=>{if(e.target===$('dl'))$('dl').close()};
-$('gu').onclick=()=>put('Guaraná Antarctica 1 L',8);$('obs').value=S.o||'';$('obs').oninput=e=>{S.o=e.target.value;draw()};
+$('gu').onclick=()=>put(...GUARANA);$('obs').value=S.o||'';$('obs').oninput=e=>{S.o=e.target.value;draw()};
 
 /* Abertura */
 {const n=new Date(new Date().toLocaleString('en-US',{timeZone:'America/Maceio'})),d=n.getDay(),h=n.getHours(),t=HORAS[d];let m;
